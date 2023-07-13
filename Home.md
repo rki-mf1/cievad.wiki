@@ -1,4 +1,4 @@
-# Wiki pages of the IMS-MP Variant Calling Benchmark Pipeline
+# Wiki pages of the variant calling evaluation workflows
 
 ### Contents
 
