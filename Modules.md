@@ -44,3 +44,8 @@ Mind that, state-of-the-art, the variant evaluation pipeline requires the varian
 I.e. the data folder of each sample has to contain a compressed VCF file, like `data/simulated_hap<N>/callset.vcf.gz`.
 The strict naming convention is likely going to be eased in future releases.
 The callset VCF does not necessarily need to be sorted or indexed, this is done anyway by the internal reformatting.
+
+<br>
+<br>
+
+[Back to ToC](https://github.com/rki-mf1/imsmp-variant-calling-benchmark/wiki)
