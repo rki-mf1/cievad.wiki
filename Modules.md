@@ -1,31 +1,22 @@
 ## Haplotype simulation
-The haplotype simulation workflow `scripts/snakemake-ci/Snakemake.simu` requires the following configuration file `scripts/snakemake-ci/snake_config_simu.yaml`:
+The haplotype simulation feature generates copies of your provided reference genome with random short genomic variants (SNPs and indels).
+The modules `config-hap-simu` and `run-hap-simu` are the building blocks of that feature.
+The two minimal commands to generate simulated haplotypes are:
 ```
-HEAD_DIR:
-   <path-to-this-dir>
-REF:
-   <path-to-my-reference>
-SAMPLES:
-   - "001"
-   - "002"
-   - "003"
-   - "004"
-   - "005"
+python scripts/pythonUI/vc_benchmark.py config-hap-simu </path/to/repository/root/dir> </path/to/a/reference/genome.fasta>
+python scripts/pythonUI/vc_benchmark.py run-hap-simu
 ```
-You may add as many samples as required. The `HEAD_DIR` refers to the top level folder of this repository.
+Upon a successful run these commands generate for each sample (under `data/simulated_hap<N>/`) a simulated haplotype sequence (`simulated.fasta`), and files documenting the variants compared to the reference (`simulated.normalized.sorted.vcf.gz` and `simulated.normalized.sorted.vcf.gz.tbi`). 
 
-## Evaluating variant calls
-The variant evaluation workflow `scripts/snakemake-ci/Snakemake.eval.readbased` for CovPipe2 using its VCF file requires the following configuration file `scripts/snakepipe-ci/snake_config_eval_readbased.yaml`:
+
+## NGS reads simulation
+The NGS reads simulation feature generates Illumina-style whole-genome NGS reads of your simulated haplotype sequences.
+The modules `config-ngs-simu` and `run-ngs-simu` are the building blocks of that feature.
+The two minimal commands to generate NGS reads are:
 ```
-HEAD_DIR:
-   <path-to-this-dir>
-SAMPLES:
-   - "001"
-   - "002"
-   - "003"
-   - "004"
-   - "005"
-RESULTS_DIR:
-   <path-to-CovPipe2-results-dir>
+python scripts/pythonUI/vc_benchmark.py config-ngs-simu </path/to/repository/root/dir>
+python scripts/pythonUI/vc_benchmark.py run-ngs-simu
 ```
-You may add as many samples as required. The `RESULTS_DIR` refers to the folder specified with the CovPipe2 `--output` parameter.
+Upon a successful run these commands generate for each sample (under `data/simulated_hap<N>/`) two files containing the forward and reverse strand NGS reads (`simulated.ngs.1.fastq` and `simulated.ngs.2.fastq`). 
+
+
