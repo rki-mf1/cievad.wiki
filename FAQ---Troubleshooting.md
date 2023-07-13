@@ -2,6 +2,7 @@
 
 2. Q: _How do I set an estimated genome coverage for the NGS read simulation?_ <br> A: The genome coverage is set via the number of fragments that reads are simulated from, that is essentially the number of read pairs that are simulated. Hence, you can calculate the expected genome coverage _C_ using the following formula: `C = (2 * NB_FRAGS * avg_read_length) / genome size`. The default _avg\_read\_length_ is set to 150bp. You have to determine the _genome size_ from your reference fasta file. _NB\_FRAG_ is a parameter you specify with the command line interface.
 
+3. Q: _How do I set an estimated genome coverage for the Nanopore read simulation?_ <br> A: The formula is similar to what is explained in answer (2): `C = (NB_READS * MEDIAN_LENGTH) / genome size`. You have to determine the _genome size_ from your reference fasta file. _NB\_FRAG_ and _MEDIAN\_LENGTH_ are parameters you specify with the command line interface.
 
 
 <br>
