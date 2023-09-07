@@ -22,7 +22,7 @@ This command will create ten (default `-n`) samples within the `data` folder and
 ```
 python cievad.py ngs
 ```
-This command will create synthetic NGS reads for each sample within the `data` folder.
+This command will create synthetic NGS reads for each sample within the `data` folder and stores your selected parameters in a configuration file within the `configs` folder.
 
 # NGS reads simulation using synthetic amplicon sequences
 ### Input data
@@ -36,10 +36,20 @@ This command will create synthetic NGS reads for each sample within the `data` f
 ```
 python cievad.py ampli -r /path/to/my/reference.fasta -p /path/to/my/primers.bed
 ```
-This command will create synthetic amplicon sequences and NGS reads for each sample within the `data` folder.
+This command will create synthetic amplicon sequences and NGS reads for each sample within the `data` folder and stores your selected parameters in a configuration file within the `configs` folder.
 
 # Long-reads simulation
-
+### Input data
+* This module automatically detects the FASTA files of the synthetic haplotype sequences from the `hap` module.
+### Output data
+* `data/simulated_hap<idx>/simulated.nanopore_aligned_reads.fasta` - The file with aligned synthetic ONT long-reads.
+* `data/simulated_hap<idx>/simulated.nanopore_unaligned_reads.fasta` - The file with unaligned synthetic ONT long-reads.
+* `data/simulated_hap<idx>/simulated.nanopore_aligned_error_profile` - The file with error profiles of the simulated synthetic long-reads.
+### Minimal working example (using parameters)
+```
+python cievad.py nano
+```
+This command will create synthetic long-reads for each sample within the `data` folder and stores your selected parameters in a configuration file within the `configs` folder.
 
 # Variant evaluation
 
