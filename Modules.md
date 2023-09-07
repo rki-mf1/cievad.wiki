@@ -13,7 +13,16 @@ python cievad.py hap -r /path/to/my/reference.fasta
 This will create ten (default `-n`) samples within the `data` folder and stores your selected parameters in a configuration file within the `configs` folder.
 
 # NGS reads simulation
-
+### Input data
+* This module automatically detects the FASTA files of the synthetic haplotype sequences from the `hap` module.
+### Output data
+* `data/simulated_hap<idx>/simulated.ngs.R1.fastq` - The file with forward oriented synthetic NGS reads.
+* `data/simulated_hap<idx>/simulated.ngs.R2.fastq` - The file with reverse oriented synthetic NGS reads, corresponding mates of R1.
+### Minimal working example (using parameters)
+```
+python cievad.py ngs
+```
+This command will create synthetic NGS reads for each sample within the `data` folder.
 
 # NGS reads simulation using synthetic amplicon sequences
 
