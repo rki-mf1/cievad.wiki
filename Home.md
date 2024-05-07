@@ -1,4 +1,4 @@
-# Wiki pages of the variant calling evaluation workflows
+# Wiki pages of the CIEVaD workflows
 
 ### Contents
 
