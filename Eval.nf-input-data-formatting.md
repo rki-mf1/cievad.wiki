@@ -2,7 +2,7 @@
 The _eval.nf_ variant callset evaluation workflow has two distinct and mutually exclusive parameters to provide input data. Both are explained in greater detail below.
 
 ### Input sample sheet
-(🟢Likely the easier to understand option.) With the `--sample_sheet` parameter the user can specify a sample sheet (CSV files) as the _eval.nf_ workflow's input data. The sample sheet must contain a table in comma-separated values. The first line of the table must be a header of the format "index,truthset,callset" in strictly that order. The following lines contain the corresponding truth- and callsets. In general, the sample sheet looks like:
+(🟢Likely the easier to understand option.) With the `--sample_sheet` parameter the user can specify a sample sheet (CSV files) as the _eval.nf_ workflow's input data. The sample sheet must contain a table in comma-separated values. The first line of the table must be a header of the format "index,truthset,callset". The following lines contain the corresponding truth- and callsets. The column order is not strict but must be consistent across all lines. In general, the sample sheet looks like:
 ```
 index,truthset,callset
 1,/path/to/truthsetOne.vcf,/path/to/callsetOne.vcf
