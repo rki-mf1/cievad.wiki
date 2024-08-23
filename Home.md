@@ -3,4 +3,5 @@
 ### Contents
 
 1. [FAQ / Troubleshooting](https://github.com/rki-mf1/imsmp-variant-calling-benchmark/wiki/FAQ---Troubleshooting)
-2. [Input data formatting for eval.nf](https://github.com/rki-mf1/cievad/wiki/Eval.nf-input-data-formatting)
+2. [Tuning workflow parameters](https://github.com/rki-mf1/cievad/wiki/Parameterization-of-the-workflow)
+3. [Input data formatting for eval.nf](https://github.com/rki-mf1/cievad/wiki/Eval.nf-input-data-formatting)
