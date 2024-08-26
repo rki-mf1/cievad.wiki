@@ -12,7 +12,7 @@ nextflow run hap.nf -profile local,conda --read_type 'ont'
 ## Via the `nextflow.config`
 Instead of providing the values through the command line, they can directly be adapted in the `nextflow.config` itself.
 
-## Special Case
+## Special Case: Illumina read quality
 When running `hap.nf` with the `--read_type 'ngs'` (default), `mason_simulator` is used to simulate reads and generate `.fastq` files. This software allows the user to specify a plethora of parameters, which are not all included in the `nextflow.config`. In a case where the user wants to incorporate a parameter that is not defined, this can be done by the `mason_additional_args` parameter. Here, the user can simply define the additional flags in a string, which will later be utilized once the software is executed.
 
 ### [Example]: setting an optional parameter via the `mason_additional_args` parameter
